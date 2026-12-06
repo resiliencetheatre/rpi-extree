@@ -1,4 +1,4 @@
-"""Read-only observer for the pinned SWUpdate 2026.05.1 progress ABI v2.0.
+"""Read-only observer for the pinned SWUpdate 2026.05.2 progress ABI v2.0.
 
 No commands are sent, and these messages never authorize activation or commit.
 """

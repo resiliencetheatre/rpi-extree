@@ -178,7 +178,7 @@ class ABTests(unittest.TestCase):
                 binary.parent.mkdir(parents=True, exist_ok=True)
                 binary.write_text('#!/bin/sh\nexit 0\n')
                 binary.chmod(0o755)
-            config = build / 'swupdate-2026.05.1/.config'
+            config = build / 'swupdate-2026.05.2/.config'
             config.parent.mkdir(parents=True)
             config.write_text(''.join('CONFIG_' + key + '=y\n' for key in
                 ('SSL_IMPL_OPENSSL', 'HASH_VERIFY', 'SIGNED_IMAGES', 'SIGALG_RAWRSA', 'HW_COMPATIBILITY', 'LIBCONFIG', 'RAW')))

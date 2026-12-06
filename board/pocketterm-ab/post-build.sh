@@ -29,7 +29,7 @@ for binary in sfdisk partx blockdev resize2fs; do
     fi
 done
 # Fail closed if Kconfig dropped a required security option in the pinned source.
-swconfig="$BUILD_DIR/swupdate-2026.05.1/.config"
+swconfig="$BUILD_DIR/swupdate-2026.05.2/.config"
 for option in SSL_IMPL_OPENSSL HASH_VERIFY SIGNED_IMAGES SIGALG_RAWRSA HW_COMPATIBILITY LIBCONFIG RAW; do
     if ! grep -qx "CONFIG_$option=y" "$swconfig"; then
         echo "Required SWUpdate option missing: CONFIG_$option" >&2

@@ -24,7 +24,7 @@ class PostBuildTests(unittest.TestCase):
             ssl = target/'usr/lib/python3.13/lib-dynload/_ssl.fixture.so'
             ssl.parent.mkdir(parents=True)
             ssl.touch()
-            build = root/'build/swupdate-2026.05.1'
+            build = root/'build/swupdate-2026.05.2'
             build.mkdir(parents=True)
             (build/'.config').write_text(''.join('CONFIG_'+option+'=y\n' for option in
                 ('SSL_IMPL_OPENSSL', 'HASH_VERIFY', 'SIGNED_IMAGES', 'SIGALG_RAWRSA', 'HW_COMPATIBILITY', 'LIBCONFIG', 'RAW')))
